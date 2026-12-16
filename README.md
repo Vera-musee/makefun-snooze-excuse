@@ -9,3 +9,6 @@ The snooze button filed a restraining order against my alarm, and legally I have
 Here the nine-minute snooze becomes court-ordered distance between two feuding bedside buttons. Produce the entry by running `OUTPUT_DIR=/tmp/out python3 main.py`.
 
 113 characters · sha256 `1bdb1f58157ee82270bb8f4489bc062feef347468b30492358a78b8a5a5f934b`
+
+Angle: legal farce, where two bedside buttons have a relationship the sleeper must respect.
+Trade-off: the courtroom setup costs words, so the nine minutes must carry the payoff alone.
